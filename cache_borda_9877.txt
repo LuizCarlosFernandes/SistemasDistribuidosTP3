@@ -1,0 +1,1540 @@
+2025-12-11T23:19:42.970953339 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:19:42
+Temp: 25,2 °C | Umid: 50,4 %
+Gases (ppm) -> CO2: 419,0 | CO: 0,9 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 18,0 | PM10: 23,7
+Outros -> Ruído: 57,5 dB | UV: 1,9
+----------------------
+2025-12-11T23:19:45.353374401 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:19:45
+Temp: 28,1 °C | Umid: 44,0 %
+Gases (ppm) -> CO2: 528,9 | CO: 1,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,8 | PM10: 15,0
+Outros -> Ruído: 47,6 dB | UV: 4,3
+----------------------
+2025-12-11T23:19:47.840377016 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:19:47
+Temp: 24,3 °C | Umid: 51,2 %
+Gases (ppm) -> CO2: 632,6 | CO: 1,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 6,4 | PM10: 11,1
+Outros -> Ruído: 48,3 dB | UV: 1,5
+----------------------
+2025-12-11T23:19:48.911951767 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:19:48
+Temp: 26,6 °C | Umid: 59,7 %
+Gases (ppm) -> CO2: 596,7 | CO: 2,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,3 | PM10: 11,0
+Outros -> Ruído: 47,0 dB | UV: 1,5
+----------------------
+2025-12-11T23:19:49.911335681 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:19:49
+Temp: 27,0 °C | Umid: 57,9 %
+Gases (ppm) -> CO2: 626,6 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,9 | PM10: 15,5
+Outros -> Ruído: 58,4 dB | UV: 3,6
+----------------------
+2025-12-11T23:19:51.118505712 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:19:51
+Temp: 27,8 °C | Umid: 53,7 %
+Gases (ppm) -> CO2: 514,6 | CO: 0,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,0 | PM10: 21,3
+Outros -> Ruído: 59,8 dB | UV: 0,8
+----------------------
+2025-12-11T23:19:52.808095171 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:19:52
+Temp: 27,2 °C | Umid: 51,9 %
+Gases (ppm) -> CO2: 617,8 | CO: 0,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,4 | PM10: 14,2
+Outros -> Ruído: 43,0 dB | UV: 0,7
+----------------------
+2025-12-11T23:19:53.348220475 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:19:53
+Temp: 25,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:19:55.895741448 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:19:55
+Temp: 22,5 °C | Umid: 55,2 %
+Gases (ppm) -> CO2: 538,5 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,4 | PM10: 12,3
+Outros -> Ruído: 46,7 dB | UV: 4,8
+----------------------
+2025-12-11T23:19:58.053521931 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:19:58
+Temp: 26,8 °C | Umid: 50,5 %
+Gases (ppm) -> CO2: 368,2 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,8 | PM10: 10,7
+Outros -> Ruído: 41,6 dB | UV: 1,1
+----------------------
+2025-12-11T23:19:58.819548606 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:19:58
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:01.698316433 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:01
+Temp: 25,8 °C | Umid: 46,0 %
+Gases (ppm) -> CO2: 475,6 | CO: 0,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,8 | PM10: 18,4
+Outros -> Ruído: 42,4 dB | UV: 2,1
+----------------------
+2025-12-11T23:20:03.923976554 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:03
+Temp: 29,0 °C | Umid: 56,4 %
+Gases (ppm) -> CO2: 559,2 | CO: 1,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,4 | PM10: 16,1
+Outros -> Ruído: 51,3 dB | UV: 1,7
+----------------------
+2025-12-11T23:20:06.913841311 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:06
+Temp: 23,4 °C | Umid: 56,7 %
+Gases (ppm) -> CO2: 453,0 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,9 | PM10: 16,7
+Outros -> Ruído: 49,3 dB | UV: 3,9
+----------------------
+2025-12-11T23:20:09.686579718 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:09
+Temp: 22,3 °C | Umid: 50,1 %
+Gases (ppm) -> CO2: 630,9 | CO: 1,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,6 | PM10: 10,4
+Outros -> Ruído: 56,6 dB | UV: 4,3
+----------------------
+2025-12-11T23:20:10.511010479 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:10
+Temp: 29,3 °C | Umid: 55,3 %
+Gases (ppm) -> CO2: 396,5 | CO: 2,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,1 | PM10: 12,4
+Outros -> Ruído: 46,3 dB | UV: 4,4
+----------------------
+2025-12-11T23:20:13.411507100 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:13
+Temp: 27,7 °C | Umid: 58,8 %
+Gases (ppm) -> CO2: 534,7 | CO: 2,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,9 | PM10: 24,7
+Outros -> Ruído: 59,9 dB | UV: 4,5
+----------------------
+2025-12-11T23:20:16.234180495 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:16
+Temp: 24,3 °C | Umid: 44,8 %
+Gases (ppm) -> CO2: 410,2 | CO: 1,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,9 | PM10: 19,4
+Outros -> Ruído: 45,0 dB | UV: 0,1
+----------------------
+2025-12-11T23:20:18.661760572 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:18
+Temp: 27,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 1298,4 | CO: 13,9 | NO2: 0,5 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:21.204456389 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:21
+Temp: 25,3 °C | Umid: 42,2 %
+Gases (ppm) -> CO2: 470,7 | CO: 1,7 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,5 | PM10: 16,5
+Outros -> Ruído: 56,5 dB | UV: 3,2
+----------------------
+2025-12-11T23:20:21.744052233 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:20:21
+Temp: 28,7 °C | Umid: 42,1 %
+Gases (ppm) -> CO2: 558,9 | CO: 1,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,0 | PM10: 15,8
+Outros -> Ruído: 41,9 dB | UV: 0,8
+----------------------
+2025-12-11T23:20:24.226560275 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:20:24
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:25.342724484 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:25
+Temp: 29,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:26.620864828 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:20:26
+Temp: 29,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:27.713742409 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:27
+Temp: 26,5 °C | Umid: 46,3 %
+Gases (ppm) -> CO2: 384,0 | CO: 2,5 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,6 | PM10: 12,1
+Outros -> Ruído: 40,3 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:28.707725481 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:20:28
+Temp: 27,8 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:30.314343454 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:30
+Temp: 23,0 °C | Umid: 49,6 %
+Gases (ppm) -> CO2: 579,5 | CO: 1,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,0 | PM10: 22,0
+Outros -> Ruído: 54,8 dB | UV: 4,8
+----------------------
+2025-12-11T23:20:31.001028494 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:20:31
+Temp: 24,0 °C | Umid: 42,8 %
+Gases (ppm) -> CO2: 632,8 | CO: 0,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,6 | PM10: 20,5
+Outros -> Ruído: 52,7 dB | UV: 2,2
+----------------------
+2025-12-11T23:20:33.090907846 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:33
+Temp: 22,2 °C | Umid: 48,7 %
+Gases (ppm) -> CO2: 505,0 | CO: 0,7 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,9 | PM10: 15,6
+Outros -> Ruído: 57,7 dB | UV: 2,6
+----------------------
+2025-12-11T23:20:35.845140474 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:20:35
+Temp: 28,1 °C | Umid: 42,2 %
+Gases (ppm) -> CO2: 559,7 | CO: 2,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,3 | PM10: 12,6
+Outros -> Ruído: 55,6 dB | UV: 2,1
+----------------------
+2025-12-11T23:20:37.254552129 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:20:37
+Temp: 28,8 °C | Umid: 45,4 %
+Gases (ppm) -> CO2: 406,6 | CO: 2,1 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,8 | PM10: 11,8
+Outros -> Ruído: 56,4 dB | UV: 3,5
+----------------------
+2025-12-11T23:20:39.305253376 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:20:39
+Temp: 27,0 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:41.368978535 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:20:41
+Temp: 27,8 °C | Umid: 56,4 %
+Gases (ppm) -> CO2: 481,5 | CO: 0,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,9 | PM10: 22,3
+Outros -> Ruído: 40,7 dB | UV: 1,6
+----------------------
+2025-12-11T23:20:43.520768605 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:20:43
+Temp: 26,2 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:46.307531677 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:20:46
+Temp: 25,7 °C | Umid: 43,2 %
+Gases (ppm) -> CO2: 554,9 | CO: 2,4 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 15,1
+Outros -> Ruído: 40,3 dB | UV: 1,6
+----------------------
+2025-12-11T23:20:48.990817675 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:48
+Temp: 28,2 °C | Umid: 50,9 %
+Gases (ppm) -> CO2: 385,6 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 10,9 | PM10: 18,4
+Outros -> Ruído: 44,3 dB | UV: 3,9
+----------------------
+2025-12-11T23:20:51.823192570 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:51
+Temp: 29,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:54.211948319 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:54
+Temp: 27,7 °C | Umid: 48,6 %
+Gases (ppm) -> CO2: 549,6 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,1 | PM10: 12,7
+Outros -> Ruído: 53,6 dB | UV: 4,6
+----------------------
+2025-12-11T23:20:57.163039257 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:57
+Temp: 28,2 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:58.514220 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:20:58
+Temp: 26,8 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:20:59.368694770 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:20:59
+Temp: 26,6 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 1286,3 | CO: 14,4 | NO2: 0,4 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:01.292281681 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:01
+Temp: 25,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:02.021353143 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:02
+Temp: 30,0 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:03.427915790 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:03
+Temp: 26,3 °C | Umid: 40,6 %
+Gases (ppm) -> CO2: 451,8 | CO: 0,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,4 | PM10: 13,3
+Outros -> Ruído: 48,1 dB | UV: 2,3
+----------------------
+2025-12-11T23:21:04.136923194 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:04
+Temp: 25,7 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:05.593994588 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:05
+Temp: 23,5 °C | Umid: 42,3 %
+Gases (ppm) -> CO2: 351,9 | CO: 1,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,9 | PM10: 15,6
+Outros -> Ruído: 54,9 dB | UV: 0,7
+----------------------
+2025-12-11T23:21:06.535131868 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:06
+Temp: 23,1 °C | Umid: 45,5 %
+Gases (ppm) -> CO2: 513,8 | CO: 2,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,9 | PM10: 10,6
+Outros -> Ruído: 47,4 dB | UV: 0,9
+----------------------
+2025-12-11T23:21:08.591363628 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:08
+Temp: 24,4 °C | Umid: 42,4 %
+Gases (ppm) -> CO2: 383,1 | CO: 0,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,9 | PM10: 18,0
+Outros -> Ruído: 56,4 dB | UV: 2,6
+----------------------
+2025-12-11T23:21:09.116414745 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:09
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:10.714609419 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:10
+Temp: 24,4 °C | Umid: 45,4 %
+Gases (ppm) -> CO2: 474,6 | CO: 1,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,0 | PM10: 24,5
+Outros -> Ruído: 41,8 dB | UV: 0,4
+----------------------
+2025-12-11T23:21:11.705305813 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:11
+Temp: 23,3 °C | Umid: 52,2 %
+Gases (ppm) -> CO2: 570,5 | CO: 2,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,7 | PM10: 20,5
+Outros -> Ruído: 59,4 dB | UV: 0,7
+----------------------
+2025-12-11T23:21:13.051157908 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:13
+Temp: 23,4 °C | Umid: 40,4 %
+Gases (ppm) -> CO2: 446,0 | CO: 1,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,8 | PM10: 15,5
+Outros -> Ruído: 41,6 dB | UV: 1,6
+----------------------
+2025-12-11T23:21:14.503221580 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:14
+Temp: 28,8 °C | Umid: 59,6 %
+Gases (ppm) -> CO2: 605,3 | CO: 0,9 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,2 | PM10: 18,8
+Outros -> Ruído: 41,5 dB | UV: 0,1
+----------------------
+2025-12-11T23:21:15.253574363 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:15
+Temp: 29,3 °C | Umid: 54,4 %
+Gases (ppm) -> CO2: 388,7 | CO: 2,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,6 | PM10: 22,0
+Outros -> Ruído: 49,5 dB | UV: 1,0
+----------------------
+2025-12-11T23:21:17.186932724 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:17
+Temp: 29,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 395,1 | CO: 0,7 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 9,2 | PM10: 16,0
+Outros -> Ruído: 41,7 dB | UV: 3,7
+----------------------
+2025-12-11T23:21:17.744821114 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:17
+Temp: 25,0 °C | Umid: 44,0 %
+Gases (ppm) -> CO2: 549,4 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,9 | PM10: 16,9
+Outros -> Ruído: 49,2 dB | UV: 3,4
+----------------------
+2025-12-11T23:21:19.723222024 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:19
+Temp: 26,7 °C | Umid: 54,6 %
+Gases (ppm) -> CO2: 468,3 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,8 | PM10: 13,0
+Outros -> Ruído: 48,0 dB | UV: 3,5
+----------------------
+2025-12-11T23:21:19.834369775 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:19
+Temp: 29,9 °C | Umid: 42,3 %
+Gases (ppm) -> CO2: 639,9 | CO: 2,3 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 18,4 | PM10: 10,1
+Outros -> Ruído: 56,6 dB | UV: 3,9
+----------------------
+2025-12-11T23:21:22.447280203 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:22
+Temp: 29,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:22.469600241 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:22
+Temp: 28,6 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:24.695955408 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:24
+Temp: 23,4 °C | Umid: 54,3 %
+Gases (ppm) -> CO2: 419,3 | CO: 1,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 18,1 | PM10: 21,1
+Outros -> Ruído: 47,5 dB | UV: 2,9
+----------------------
+2025-12-11T23:21:24.918371462 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:24
+Temp: 25,4 °C | Umid: 54,1 %
+Gases (ppm) -> CO2: 501,5 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 9,2 | PM10: 24,3
+Outros -> Ruído: 50,6 dB | UV: 4,3
+----------------------
+2025-12-11T23:21:27.260309377 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:27
+Temp: 26,4 °C | Umid: 53,1 %
+Gases (ppm) -> CO2: 468,1 | CO: 2,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,9 | PM10: 12,2
+Outros -> Ruído: 47,4 dB | UV: 4,6
+----------------------
+2025-12-11T23:21:27.554668162 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:27
+Temp: 24,9 °C | Umid: 58,9 %
+Gases (ppm) -> CO2: 502,7 | CO: 0,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,5 | PM10: 18,2
+Outros -> Ruído: 40,2 dB | UV: 3,7
+----------------------
+2025-12-11T23:21:29.730854177 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:29
+Temp: 24,7 °C | Umid: 56,2 %
+Gases (ppm) -> CO2: 431,0 | CO: 1,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 8,1 | PM10: 23,3
+Outros -> Ruído: 58,2 dB | UV: 2,7
+----------------------
+2025-12-11T23:21:30.016154122 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:30
+Temp: 23,9 °C | Umid: 46,3 %
+Gases (ppm) -> CO2: 481,5 | CO: 2,1 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 18,5 | PM10: 19,9
+Outros -> Ruído: 48,2 dB | UV: 2,3
+----------------------
+2025-12-11T23:21:32.064266425 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:32
+Temp: 22,7 °C | Umid: 54,7 %
+Gases (ppm) -> CO2: 567,8 | CO: 1,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,1 | PM10: 18,8
+Outros -> Ruído: 48,2 dB | UV: 4,3
+----------------------
+2025-12-11T23:21:32.157492223 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:32
+Temp: 23,9 °C | Umid: 49,6 %
+Gases (ppm) -> CO2: 551,8 | CO: 0,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 6,4 | PM10: 23,0
+Outros -> Ruído: 48,3 dB | UV: 0,5
+----------------------
+2025-12-11T23:21:34.376783275 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:34
+Temp: 24,4 °C | Umid: 53,8 %
+Gases (ppm) -> CO2: 550,6 | CO: 0,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,2 | PM10: 13,3
+Outros -> Ruído: 55,5 dB | UV: 4,9
+----------------------
+2025-12-11T23:21:34.380719819 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:34
+Temp: 28,6 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:36.988085230 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:36
+Temp: 26,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:37.035060081 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:37
+Temp: 25,7 °C | Umid: 51,5 %
+Gases (ppm) -> CO2: 615,4 | CO: 0,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 7,2 | PM10: 16,4
+Outros -> Ruído: 49,1 dB | UV: 0,1
+----------------------
+2025-12-11T23:21:39.607354801 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:39
+Temp: 23,9 °C | Umid: 52,9 %
+Gases (ppm) -> CO2: 492,3 | CO: 1,7 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,9 | PM10: 17,8
+Outros -> Ruído: 44,3 dB | UV: 3,7
+----------------------
+2025-12-11T23:21:39.843552904 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:39
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:41.621440942 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:41
+Temp: 23,4 °C | Umid: 44,2 %
+Gases (ppm) -> CO2: 576,3 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,5 | PM10: 12,9
+Outros -> Ruído: 48,5 dB | UV: 4,7
+----------------------
+2025-12-11T23:21:42.153848218 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:42
+Temp: 27,6 °C | Umid: 45,2 %
+Gases (ppm) -> CO2: 358,4 | CO: 1,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 9,5 | PM10: 24,2
+Outros -> Ruído: 40,8 dB | UV: 4,4
+----------------------
+2025-12-11T23:21:44.486152271 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:44
+Temp: 26,5 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:44.732474719 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:44
+Temp: 24,7 °C | Umid: 47,4 %
+Gases (ppm) -> CO2: 549,1 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,4 | PM10: 17,6
+Outros -> Ruído: 59,5 dB | UV: 0,1
+----------------------
+2025-12-11T23:21:46.985783754 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:46
+Temp: 23,4 °C | Umid: 55,3 %
+Gases (ppm) -> CO2: 451,0 | CO: 2,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,0 | PM10: 17,1
+Outros -> Ruído: 41,6 dB | UV: 1,7
+----------------------
+2025-12-11T23:21:47.157990411 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:47
+Temp: 25,8 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:49.731358982 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:49
+Temp: 23,0 °C | Umid: 48,3 %
+Gases (ppm) -> CO2: 350,6 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,2 | PM10: 17,4
+Outros -> Ruído: 57,2 dB | UV: 2,2
+----------------------
+2025-12-11T23:21:49.942094693 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:49
+Temp: 25,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:51.761681730 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:51
+Temp: 28,5 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:52.142652738 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:52
+Temp: 27,1 °C | Umid: 43,0 %
+Gases (ppm) -> CO2: 541,6 | CO: 1,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,3 | PM10: 10,7
+Outros -> Ruído: 57,5 dB | UV: 2,6
+----------------------
+2025-12-11T23:21:53.881269530 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:53
+Temp: 28,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:54.929147761 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:54
+Temp: 28,9 °C | Umid: 51,8 %
+Gases (ppm) -> CO2: 462,2 | CO: 2,1 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,8 | PM10: 19,5
+Outros -> Ruído: 55,9 dB | UV: 4,2
+----------------------
+2025-12-11T23:21:56.300850253 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:56
+Temp: 27,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:57.511561890 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:57
+Temp: 28,6 °C | Umid: 58,3 %
+Gases (ppm) -> CO2: 583,8 | CO: 2,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 16,3
+Outros -> Ruído: 59,4 dB | UV: 0,1
+----------------------
+2025-12-11T23:21:58.619420295 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:21:58
+Temp: 28,0 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:21:59.755929155 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:21:59
+Temp: 28,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:00.993865675 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:00
+Temp: 29,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 106,8 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:02.220391940 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:02
+Temp: 25,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:03.939381721 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:03
+Temp: 25,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:04.887407467 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:04
+Temp: 29,7 °C | Umid: 57,5 %
+Gases (ppm) -> CO2: 645,1 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 7,1 | PM10: 19,5
+Outros -> Ruído: 58,0 dB | UV: 2,3
+----------------------
+2025-12-11T23:22:06.262817324 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:06
+Temp: 28,6 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:07.640678217 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:07
+Temp: 26,4 °C | Umid: 59,4 %
+Gases (ppm) -> CO2: 353,1 | CO: 1,4 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,3 | PM10: 24,1
+Outros -> Ruído: 51,0 dB | UV: 2,7
+----------------------
+2025-12-11T23:22:09.087085571 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:09
+Temp: 28,7 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:10.198448150 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:10
+Temp: 26,6 °C | Umid: 52,7 %
+Gases (ppm) -> CO2: 540,7 | CO: 1,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,3 | PM10: 21,6
+Outros -> Ruído: 40,3 dB | UV: 0,8
+----------------------
+2025-12-11T23:22:11.980942688 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:11
+Temp: 24,0 °C | Umid: 47,1 %
+Gases (ppm) -> CO2: 542,2 | CO: 1,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,9 | PM10: 14,4
+Outros -> Ruído: 56,3 dB | UV: 0,8
+----------------------
+2025-12-11T23:22:12.834210816 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:12
+Temp: 23,7 °C | Umid: 44,5 %
+Gases (ppm) -> CO2: 593,1 | CO: 2,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,2 | PM10: 20,3
+Outros -> Ruído: 48,4 dB | UV: 3,7
+----------------------
+2025-12-11T23:22:14.782244302 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:14
+Temp: 28,1 °C | Umid: 57,1 %
+Gases (ppm) -> CO2: 633,3 | CO: 2,1 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,2 | PM10: 13,8
+Outros -> Ruído: 50,7 dB | UV: 2,3
+----------------------
+2025-12-11T23:22:15.406540510 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:15
+Temp: 26,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:17.381189517 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:22:17
+Temp: 27,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:17.761343578 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:17
+Temp: 29,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:20.043716467 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:22:20
+Temp: 22,9 °C | Umid: 49,8 %
+Gases (ppm) -> CO2: 387,2 | CO: 2,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,5 | PM10: 14,2
+Outros -> Ruído: 44,0 dB | UV: 1,8
+----------------------
+2025-12-11T23:22:20.152403522 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:20
+Temp: 28,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:22.435694479 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:22
+Temp: 27,2 °C | Umid: 53,8 %
+Gases (ppm) -> CO2: 442,3 | CO: 1,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,0 | PM10: 11,6
+Outros -> Ruído: 44,2 dB | UV: 2,4
+----------------------
+2025-12-11T23:22:22.773339978 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:22:22
+Temp: 25,9 °C | Umid: 58,8 %
+Gases (ppm) -> CO2: 364,9 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,7 | PM10: 11,6
+Outros -> Ruído: 50,3 dB | UV: 4,4
+----------------------
+2025-12-11T23:22:25.036198558 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:25
+Temp: 25,4 °C | Umid: 49,5 %
+Gases (ppm) -> CO2: 363,4 | CO: 1,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 10,6 | PM10: 12,9
+Outros -> Ruído: 47,6 dB | UV: 1,6
+----------------------
+2025-12-11T23:22:25.574068804 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:22:25
+Temp: 24,9 °C | Umid: 59,2 %
+Gases (ppm) -> CO2: 507,8 | CO: 1,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,3 | PM10: 19,4
+Outros -> Ruído: 48,3 dB | UV: 1,6
+----------------------
+2025-12-11T23:22:27.073012514 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:27
+Temp: 23,6 °C | Umid: 48,2 %
+Gases (ppm) -> CO2: 610,2 | CO: 0,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,6 | PM10: 21,8
+Outros -> Ruído: 43,7 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:28.152425939 | --- LEITURA SENSOR ---
+ID: Sensor-847 | Data: 11/12 23:22:28
+Temp: 25,1 °C | Umid: 44,7 %
+Gases (ppm) -> CO2: 402,8 | CO: 0,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,6 | PM10: 22,0
+Outros -> Ruído: 41,0 dB | UV: 4,1
+----------------------
+2025-12-11T23:22:30.056200747 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:30
+Temp: 29,1 °C | Umid: 50,4 %
+Gases (ppm) -> CO2: 390,8 | CO: 2,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,3 | PM10: 24,2
+Outros -> Ruído: 46,1 dB | UV: 0,8
+----------------------
+2025-12-11T23:22:30.081161988 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:30
+Temp: 28,6 °C | Umid: 59,3 %
+Gases (ppm) -> CO2: 535,9 | CO: 2,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 18,5 | PM10: 10,6
+Outros -> Ruído: 57,0 dB | UV: 2,7
+----------------------
+2025-12-11T23:22:32.082483145 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:32
+Temp: 29,8 °C | Umid: 50,4 %
+Gases (ppm) -> CO2: 445,5 | CO: 1,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,2 | PM10: 20,9
+Outros -> Ruído: 50,3 dB | UV: 4,4
+----------------------
+2025-12-11T23:22:32.974632724 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:32
+Temp: 28,7 °C | Umid: 47,3 %
+Gases (ppm) -> CO2: 412,9 | CO: 2,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 9,9 | PM10: 18,6
+Outros -> Ruído: 57,0 dB | UV: 2,2
+----------------------
+2025-12-11T23:22:34.932032261 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:34
+Temp: 24,4 °C | Umid: 44,9 %
+Gases (ppm) -> CO2: 457,7 | CO: 0,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 6,1 | PM10: 11,2
+Outros -> Ruído: 45,2 dB | UV: 4,7
+----------------------
+2025-12-11T23:22:35.114061809 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:35
+Temp: 27,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:36.941511794 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:36
+Temp: 29,3 °C | Umid: 55,2 %
+Gases (ppm) -> CO2: 416,4 | CO: 2,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,2 | PM10: 13,7
+Outros -> Ruído: 47,7 dB | UV: 3,1
+----------------------
+2025-12-11T23:22:37.290310766 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:37
+Temp: 39,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 10,4
+----------------------
+2025-12-11T23:22:39.533041659 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:39
+Temp: 28,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:39.990752560 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:39
+Temp: 27,0 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:41.806531198 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:41
+Temp: 29,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:42.185347726 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:42
+Temp: 26,8 °C | Umid: 55,6 %
+Gases (ppm) -> CO2: 449,9 | CO: 0,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,1 | PM10: 14,6
+Outros -> Ruído: 51,6 dB | UV: 2,7
+----------------------
+2025-12-11T23:22:44.496977595 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:44
+Temp: 24,3 °C | Umid: 53,3 %
+Gases (ppm) -> CO2: 609,6 | CO: 1,3 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 6,1 | PM10: 18,7
+Outros -> Ruído: 54,4 dB | UV: 2,0
+----------------------
+2025-12-11T23:22:44.585773876 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:44
+Temp: 28,8 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:47.157543985 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:47
+Temp: 24,5 °C | Umid: 53,6 %
+Gases (ppm) -> CO2: 560,0 | CO: 1,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 7,6 | PM10: 22,1
+Outros -> Ruído: 54,4 dB | UV: 2,5
+----------------------
+2025-12-11T23:22:47.428187629 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:47
+Temp: 29,8 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:49.407962529 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:49
+Temp: 23,1 °C | Umid: 44,4 %
+Gases (ppm) -> CO2: 462,0 | CO: 1,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,8 | PM10: 12,5
+Outros -> Ruído: 49,1 dB | UV: 2,1
+----------------------
+2025-12-11T23:22:49.652933662 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:49
+Temp: 22,5 °C | Umid: 45,9 %
+Gases (ppm) -> CO2: 514,8 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 9,1 | PM10: 10,7
+Outros -> Ruído: 55,6 dB | UV: 0,6
+----------------------
+2025-12-11T23:22:51.870547886 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:51
+Temp: 27,8 °C | Umid: 42,4 %
+Gases (ppm) -> CO2: 528,9 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 8,6 | PM10: 17,6
+Outros -> Ruído: 57,7 dB | UV: 2,9
+----------------------
+2025-12-11T23:22:52.430333976 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:52
+Temp: 28,7 °C | Umid: 40,2 %
+Gases (ppm) -> CO2: 556,6 | CO: 2,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 6,8 | PM10: 16,4
+Outros -> Ruído: 42,0 dB | UV: 1,8
+----------------------
+2025-12-11T23:22:54.529259932 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:54
+Temp: 23,3 °C | Umid: 47,6 %
+Gases (ppm) -> CO2: 597,0 | CO: 2,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 8,9 | PM10: 19,4
+Outros -> Ruído: 54,9 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:55.124815571 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:55
+Temp: 27,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:22:56.806715482 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:56
+Temp: 26,3 °C | Umid: 57,3 %
+Gases (ppm) -> CO2: 532,4 | CO: 1,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 22,0
+Outros -> Ruído: 56,2 dB | UV: 0,9
+----------------------
+2025-12-11T23:22:57.162263692 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:57
+Temp: 23,7 °C | Umid: 59,7 %
+Gases (ppm) -> CO2: 374,2 | CO: 1,8 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,4 | PM10: 17,6
+Outros -> Ruído: 45,0 dB | UV: 1,8
+----------------------
+2025-12-11T23:22:59.120084827 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:22:59
+Temp: 25,2 °C | Umid: 45,5 %
+Gases (ppm) -> CO2: 648,8 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,1 | PM10: 18,0
+Outros -> Ruído: 40,1 dB | UV: 3,2
+----------------------
+2025-12-11T23:22:59.697712602 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:22:59
+Temp: 23,9 °C | Umid: 58,5 %
+Gases (ppm) -> CO2: 595,1 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 18,5 | PM10: 15,2
+Outros -> Ruído: 53,6 dB | UV: 2,9
+----------------------
+2025-12-11T23:23:01.942397841 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:23:01
+Temp: 27,6 °C | Umid: 56,8 %
+Gases (ppm) -> CO2: 367,0 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,1 | PM10: 15,6
+Outros -> Ruído: 42,2 dB | UV: 3,7
+----------------------
+2025-12-11T23:23:02.261382877 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:02
+Temp: 28,5 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:04.025950340 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:23:04
+Temp: 26,0 °C | Umid: 50,3 %
+Gases (ppm) -> CO2: 560,2 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 7,9 | PM10: 15,9
+Outros -> Ruído: 40,6 dB | UV: 4,2
+----------------------
+2025-12-11T23:23:04.788922502 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:04
+Temp: 27,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:06.499561036 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:06
+Temp: 26,6 °C | Umid: 52,9 %
+Gases (ppm) -> CO2: 427,0 | CO: 1,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 10,5 | PM10: 16,3
+Outros -> Ruído: 59,2 dB | UV: 2,1
+----------------------
+2025-12-11T23:23:07.238551134 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:07
+Temp: 25,6 °C | Umid: 50,2 %
+Gases (ppm) -> CO2: 547,3 | CO: 1,3 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 7,8 | PM10: 17,3
+Outros -> Ruído: 46,2 dB | UV: 4,1
+----------------------
+2025-12-11T23:23:08.832008278 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:08
+Temp: 27,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:09.791974539 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:09
+Temp: 25,5 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:11.781645409 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:11
+Temp: 26,6 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:12.026954628 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:12
+Temp: 25,0 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:14.469158952 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:14
+Temp: 29,1 °C | Umid: 43,9 %
+Gases (ppm) -> CO2: 638,3 | CO: 0,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,4 | PM10: 24,8
+Outros -> Ruído: 58,8 dB | UV: 4,4
+----------------------
+2025-12-11T23:23:14.896531669 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:14
+Temp: 26,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:16.961959367 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:16
+Temp: 28,7 °C | Umid: 55,8 %
+Gases (ppm) -> CO2: 624,9 | CO: 0,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 18,5
+Outros -> Ruído: 50,9 dB | UV: 0,8
+----------------------
+2025-12-11T23:23:17.261729009 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:17
+Temp: 28,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:18.978277775 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:18
+Temp: 24,4 °C | Umid: 44,4 %
+Gases (ppm) -> CO2: 474,3 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 6,8 | PM10: 23,6
+Outros -> Ruído: 46,9 dB | UV: 4,4
+----------------------
+2025-12-11T23:23:19.314553090 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:19
+Temp: 28,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:21.039756278 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:21
+Temp: 25,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:21.818853986 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:21
+Temp: 24,6 °C | Umid: 48,5 %
+Gases (ppm) -> CO2: 561,7 | CO: 1,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,4 | PM10: 22,0
+Outros -> Ruído: 46,1 dB | UV: 2,7
+----------------------
+2025-12-11T23:23:23.468322326 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:23
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:24.723285481 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:24
+Temp: 22,8 °C | Umid: 45,5 %
+Gases (ppm) -> CO2: 590,9 | CO: 1,8 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 10,8 | PM10: 18,1
+Outros -> Ruído: 52,7 dB | UV: 2,5
+----------------------
+2025-12-11T23:23:26.357001859 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:26
+Temp: 26,3 °C | Umid: 58,0 %
+Gases (ppm) -> CO2: 517,3 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,8 | PM10: 15,4
+Outros -> Ruído: 54,1 dB | UV: 3,7
+----------------------
+2025-12-11T23:23:27.541703193 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:27
+Temp: 28,7 °C | Umid: 51,8 %
+Gases (ppm) -> CO2: 551,5 | CO: 0,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,3 | PM10: 18,4
+Outros -> Ruído: 50,8 dB | UV: 4,7
+----------------------
+2025-12-11T23:23:28.568379018 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:28
+Temp: 23,0 °C | Umid: 44,8 %
+Gases (ppm) -> CO2: 436,6 | CO: 1,5 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,3 | PM10: 11,7
+Outros -> Ruído: 42,9 dB | UV: 4,1
+----------------------
+2025-12-11T23:23:29.637657400 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:29
+Temp: 27,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:31.246825962 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:31
+Temp: 24,0 °C | Umid: 55,0 %
+Gases (ppm) -> CO2: 373,0 | CO: 1,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,5 | PM10: 10,8
+Outros -> Ruído: 42,3 dB | UV: 3,7
+----------------------
+2025-12-11T23:23:32.128366039 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:32
+Temp: 26,0 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:33.888221704 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:33
+Temp: 26,7 °C | Umid: 48,5 %
+Gases (ppm) -> CO2: 577,9 | CO: 1,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 5,2 | PM10: 19,6
+Outros -> Ruído: 58,8 dB | UV: 0,1
+----------------------
+2025-12-11T23:23:34.271431110 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:34
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 118,6 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:36.260685062 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:36
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:36.618678482 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:36
+Temp: 27,2 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:39.145241320 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:39
+Temp: 26,5 °C | Umid: 44,8 %
+Gases (ppm) -> CO2: 460,5 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,7 | PM10: 17,9
+Outros -> Ruído: 53,2 dB | UV: 1,8
+----------------------
+2025-12-11T23:23:39.180779798 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:39
+Temp: 27,5 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:41.301838709 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:41
+Temp: 25,0 °C | Umid: 56,4 %
+Gases (ppm) -> CO2: 633,5 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,8 | PM10: 16,8
+Outros -> Ruído: 55,7 dB | UV: 1,4
+----------------------
+2025-12-11T23:23:41.654376345 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:41
+Temp: 28,0 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:43.661710129 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:43
+Temp: 27,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:45.157927085 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:23:45
+Temp: 22,3 °C | Umid: 59,7 %
+Gases (ppm) -> CO2: 570,8 | CO: 0,9 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,8 | PM10: 22,4
+Outros -> Ruído: 41,2 dB | UV: 3,3
+----------------------
+2025-12-11T23:23:46.355284751 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:46
+Temp: 29,3 °C | Umid: 42,3 %
+Gases (ppm) -> CO2: 488,2 | CO: 1,3 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,5 | PM10: 20,9
+Outros -> Ruído: 47,7 dB | UV: 1,3
+----------------------
+2025-12-11T23:23:47.287277817 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:23:47
+Temp: 28,0 °C | Umid: 44,7 %
+Gases (ppm) -> CO2: 422,6 | CO: 1,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,7 | PM10: 14,1
+Outros -> Ruído: 45,3 dB | UV: 4,6
+----------------------
+2025-12-11T23:23:48.678611426 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:48
+Temp: 26,8 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:49.505648773 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:23:49
+Temp: 28,4 °C | Umid: 56,7 %
+Gases (ppm) -> CO2: 561,1 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 9,6 | PM10: 16,0
+Outros -> Ruído: 40,4 dB | UV: 4,2
+----------------------
+2025-12-11T23:23:51.483014970 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:51
+Temp: 28,2 °C | Umid: 53,2 %
+Gases (ppm) -> CO2: 356,7 | CO: 2,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,1 | PM10: 14,2
+Outros -> Ruído: 49,8 dB | UV: 0,1
+----------------------
+2025-12-11T23:23:51.660128655 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:23:51
+Temp: 26,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:53.886564017 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:23:53
+Temp: 28,7 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:54.339400653 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:54
+Temp: 25,2 °C | Umid: 45,3 %
+Gases (ppm) -> CO2: 507,2 | CO: 1,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,6 | PM10: 12,8
+Outros -> Ruído: 42,7 dB | UV: 3,2
+----------------------
+2025-12-11T23:23:56.941579673 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:56
+Temp: 26,2 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:57.031000686 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:57
+Temp: 28,6 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:23:59.017969971 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:23:59
+Temp: 25,0 °C | Umid: 45,7 %
+Gases (ppm) -> CO2: 414,6 | CO: 0,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,8 | PM10: 15,3
+Outros -> Ruído: 43,6 dB | UV: 4,5
+----------------------
+2025-12-11T23:23:59.799246964 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:23:59
+Temp: 27,0 °C | Umid: 56,0 %
+Gases (ppm) -> CO2: 544,9 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 6,6 | PM10: 24,5
+Outros -> Ruído: 43,0 dB | UV: 0,5
+----------------------
+2025-12-11T23:24:01.890620460 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:01
+Temp: 26,5 °C | Umid: 40,5 %
+Gases (ppm) -> CO2: 492,1 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,3 | PM10: 20,7
+Outros -> Ruído: 51,0 dB | UV: 4,9
+----------------------
+2025-12-11T23:24:02.452600519 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:02
+Temp: 26,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:04.675194222 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:04
+Temp: 25,9 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:05.099396077 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:05
+Temp: 28,4 °C | Umid: 58,2 %
+Gases (ppm) -> CO2: 479,4 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,8 | PM10: 24,7
+Outros -> Ruído: 44,3 dB | UV: 2,8
+----------------------
+2025-12-11T23:24:07.234728952 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:07
+Temp: 26,3 °C | Umid: 44,6 %
+Gases (ppm) -> CO2: 589,5 | CO: 1,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 8,8 | PM10: 22,8
+Outros -> Ruído: 58,2 dB | UV: 3,6
+----------------------
+2025-12-11T23:24:07.836872868 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:07
+Temp: 25,6 °C | Umid: 59,6 %
+Gases (ppm) -> CO2: 513,6 | CO: 2,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 7,4 | PM10: 10,2
+Outros -> Ruído: 51,3 dB | UV: 4,2
+----------------------
+2025-12-11T23:24:09.506862001 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:09
+Temp: 27,7 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:10.512365433 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:10
+Temp: 27,5 °C | Umid: 46,0 %
+Gases (ppm) -> CO2: 614,9 | CO: 0,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 18,0 | PM10: 17,1
+Outros -> Ruído: 57,3 dB | UV: 0,5
+----------------------
+2025-12-11T23:24:12.193373525 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:12
+Temp: 23,8 °C | Umid: 57,0 %
+Gases (ppm) -> CO2: 449,3 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,8 | PM10: 17,6
+Outros -> Ruído: 51,2 dB | UV: 0,8
+----------------------
+2025-12-11T23:24:12.970883750 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:12
+Temp: 30,8 °C | Umid: 16,4 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:15.140911299 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:15
+Temp: 23,9 °C | Umid: 57,0 %
+Gases (ppm) -> CO2: 559,3 | CO: 0,8 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,7 | PM10: 19,2
+Outros -> Ruído: 47,1 dB | UV: 0,9
+----------------------
+2025-12-11T23:24:15.715242227 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:15
+Temp: 25,6 °C | Umid: 43,3 %
+Gases (ppm) -> CO2: 505,4 | CO: 2,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 9,7 | PM10: 11,5
+Outros -> Ruído: 42,8 dB | UV: 4,5
+----------------------
+2025-12-11T23:24:17.706397729 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:17
+Temp: 27,4 °C | Umid: 42,0 %
+Gases (ppm) -> CO2: 466,5 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,5 | PM10: 15,9
+Outros -> Ruído: 48,7 dB | UV: 3,1
+----------------------
+2025-12-11T23:24:18.356866482 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:18
+Temp: 24,4 °C | Umid: 46,8 %
+Gases (ppm) -> CO2: 562,6 | CO: 2,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,4 | PM10: 24,4
+Outros -> Ruído: 47,8 dB | UV: 1,3
+----------------------
+2025-12-11T23:24:20.293919265 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:20
+Temp: 28,5 °C | Umid: 40,3 %
+Gases (ppm) -> CO2: 493,6 | CO: 2,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,7 | PM10: 24,8
+Outros -> Ruído: 47,5 dB | UV: 3,6
+----------------------
+2025-12-11T23:24:21.042978927 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:21
+Temp: 22,0 °C | Umid: 49,1 %
+Gases (ppm) -> CO2: 637,7 | CO: 0,5 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,2 | PM10: 16,4
+Outros -> Ruído: 42,5 dB | UV: 1,1
+----------------------
+2025-12-11T23:24:22.528902436 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:22
+Temp: 24,3 °C | Umid: 55,2 %
+Gases (ppm) -> CO2: 359,1 | CO: 2,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 17,7 | PM10: 14,0
+Outros -> Ruído: 50,7 dB | UV: 4,7
+----------------------
+2025-12-11T23:24:23.328484751 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:23
+Temp: 24,1 °C | Umid: 51,8 %
+Gases (ppm) -> CO2: 637,3 | CO: 0,7 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 7,1 | PM10: 14,3
+Outros -> Ruído: 59,3 dB | UV: 2,6
+----------------------
+2025-12-11T23:24:24.928090092 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:24
+Temp: 24,6 °C | Umid: 57,6 %
+Gases (ppm) -> CO2: 532,1 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,1 | PM10: 14,6
+Outros -> Ruído: 48,3 dB | UV: 1,6
+----------------------
+2025-12-11T23:24:25.977096349 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:25
+Temp: 25,4 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:27.467546496 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:27
+Temp: 22,7 °C | Umid: 51,3 %
+Gases (ppm) -> CO2: 579,8 | CO: 1,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,2 | PM10: 24,1
+Outros -> Ruído: 57,2 dB | UV: 2,7
+----------------------
+2025-12-11T23:24:28.824325052 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:28
+Temp: 25,2 °C | Umid: 45,5 %
+Gases (ppm) -> CO2: 507,0 | CO: 1,1 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 19,9 | PM10: 22,3
+Outros -> Ruído: 45,0 dB | UV: 4,2
+----------------------
+2025-12-11T23:24:30.248017634 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:30
+Temp: 23,6 °C | Umid: 52,1 %
+Gases (ppm) -> CO2: 572,9 | CO: 1,3 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 16,8 | PM10: 16,8
+Outros -> Ruído: 46,0 dB | UV: 1,5
+----------------------
+2025-12-11T23:24:31.622721673 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:31
+Temp: 28,5 °C | Umid: 50,4 %
+Gases (ppm) -> CO2: 452,6 | CO: 1,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,1 | PM10: 24,6
+Outros -> Ruído: 42,7 dB | UV: 0,8
+----------------------
+2025-12-11T23:24:33.157258133 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:33
+Temp: 25,1 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:34.359160671 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:34
+Temp: 25,9 °C | Umid: 41,2 %
+Gases (ppm) -> CO2: 386,4 | CO: 1,6 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 8,7 | PM10: 18,5
+Outros -> Ruído: 54,2 dB | UV: 4,4
+----------------------
+2025-12-11T23:24:35.274182371 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:35
+Temp: 27,0 °C | Umid: 54,0 %
+Gases (ppm) -> CO2: 545,5 | CO: 1,0 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 12,1 | PM10: 20,9
+Outros -> Ruído: 48,1 dB | UV: 1,1
+----------------------
+2025-12-11T23:24:36.757517215 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:36
+Temp: 26,5 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:37.360486373 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:37
+Temp: 26,2 °C | Umid: 43,1 %
+Gases (ppm) -> CO2: 511,2 | CO: 1,2 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 13,3 | PM10: 17,0
+Outros -> Ruído: 55,2 dB | UV: 0,3
+----------------------
+2025-12-11T23:24:39.075068311 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:39
+Temp: 27,0 °C | Umid: 49,7 %
+Gases (ppm) -> CO2: 371,6 | CO: 2,4 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 10,5 | PM10: 13,8
+Outros -> Ruído: 41,7 dB | UV: 4,9
+----------------------
+2025-12-11T23:24:40.351177772 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:40
+Temp: 25,3 °C | Umid: 59,0 %
+Gases (ppm) -> CO2: 521,0 | CO: 0,6 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 14,4 | PM10: 14,9
+Outros -> Ruído: 59,8 dB | UV: 3,9
+----------------------
+2025-12-11T23:24:41.176889830 | --- LEITURA SENSOR ---
+ID: Sensor-603 | Data: 11/12 23:24:41
+Temp: 28,3 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,1
+Partículas (µg/m³) -> PM2.5: 80,9 | PM10: 73,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
+2025-12-11T23:24:43.059336360 | --- LEITURA SENSOR ---
+ID: Sensor-329 | Data: 11/12 23:24:43
+Temp: 25,0 °C | Umid: 55,4 %
+Gases (ppm) -> CO2: 520,1 | CO: 2,5 | NO2: 0,0 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 11,7 | PM10: 10,3
+Outros -> Ruído: 56,2 dB | UV: 4,6
+----------------------
+2025-12-11T23:24:45.940643162 | --- LEITURA SENSOR ---
+ID: Sensor-336 | Data: 11/12 23:24:45
+Temp: 29,6 °C | Umid: 50,0 %
+Gases (ppm) -> CO2: 500,0 | CO: 1,0 | NO2: 0,1 | SO2: 0,0
+Partículas (µg/m³) -> PM2.5: 15,0 | PM10: 20,0
+Outros -> Ruído: 60,0 dB | UV: 3,0
+----------------------
